@@ -65,7 +65,7 @@ A **Duolingo-style mobile app** that helps students in Costa Rica prepare for th
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=lord-pixc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=lord-pixc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lord-pixc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
 
 <img src="https://streak-stats.demolab.com?user=lord-pixc&theme=tokyonight&hide_border=true&background=0d1117" />
