@@ -61,24 +61,6 @@ A **Duolingo-style mobile app** that helps students in Costa Rica prepare for th
 
 </div>
 
-## ⭐ Featured projects
-
-<div align="center">
-
-<a href="https://github.com/lord-pixc/EntityEngine">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lord-pixc&repo=EntityEngine&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/lord-pixc/kanas-anki-cards">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lord-pixc&repo=kanas-anki-cards&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-
-</div>
-
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| 🎮 [**EntityEngine**](https://github.com/lord-pixc/EntityEngine) | Lightweight 2D game engine prototype: main loop, input mapping, timing, logging and a pluggable 2D renderer | C++17 · SDL3 · CMake |
-| 🈁 [**kanas-anki-cards**](https://github.com/lord-pixc/kanas-anki-cards) | Web app to learn hiragana & katakana with Anki-style cards that teach stroke order, with filters | TypeScript |
-
 ## 📊 GitHub stats
 
 <div align="center">
@@ -87,15 +69,5 @@ A **Duolingo-style mobile app** that helps students in Costa Rica prepare for th
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lord-pixc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
 
 <img src="https://streak-stats.demolab.com?user=lord-pixc&theme=tokyonight&hide_border=true&background=0d1117" />
-
-<img src="https://ghchart.rshah.org/7c3aed/lord-pixc" alt="contribution chart" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer" width="100%"/>
 
 </div>
