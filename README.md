@@ -55,8 +55,8 @@ A **Duolingo-style mobile app** that helps students in Costa Rica prepare for th
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,ts,js,html,css&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,astro,supabase,postgres,cmake,git,github&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=cpp,python,ts,html,css&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,supabase,postgres,cmake,git,github&theme=dark" /><br/>
 <img src="https://skillicons.dev/icons?i=linux,arch,bash,neovim,vscode,figma&theme=dark" />
 
 </div>
