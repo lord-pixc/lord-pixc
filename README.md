@@ -88,7 +88,7 @@ A **Duolingo-style mobile app** that helps students in Costa Rica prepare for th
 
 <img src="https://streak-stats.demolab.com?user=lord-pixc&theme=tokyonight&hide_border=true&background=0d1117" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lord-pixc&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" />
+<img src="https://ghchart.rshah.org/7c3aed/lord-pixc" alt="contribution chart" width="100%" />
 
 </div>
 
